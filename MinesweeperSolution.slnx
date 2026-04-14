@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Minesweeper.Tests/Minesweeper.Tests.csproj" />
+  <Project Path="MinesweeperClassLibrary/MinesweeperClassLibrary.csproj" />
+  <Project Path="MinesweeperConsoleApp/MinesweeperConsoleApp.csproj" />
+  <Project Path="MinesweeperGUI/MinesweeperGUI.csproj" Id="9d9c5df9-7b45-4d7d-9eab-db455f063d6f" />
+</Solution>
